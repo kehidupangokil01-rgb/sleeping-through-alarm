@@ -7,6 +7,7 @@ sleeper woke at 9:17 to the boss texting from inside the meeting.
 
 import os
 from pathlib import Path
+
 LINE = (
     "My alarm rang at 6:40, I thanked it for its service, and woke at 9:17 to my boss "
     "texting 'per my last message' from inside the meeting."
@@ -16,7 +17,7 @@ CAP = 140
 
 def entry_text() -> str:
     """Return the one line, checked against the bounty cap."""
-    assert len(LINE) <= CAP, "one groggy line, no more"
+    assert len(LINE) <= CAP, "one short line, no more"
     assert "\n" not in LINE, "exactly one line"
     return LINE
 
